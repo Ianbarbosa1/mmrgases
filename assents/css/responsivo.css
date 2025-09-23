@@ -325,14 +325,14 @@
     }
     .feed{
         width: 470px;
-        height: 307px;
+        height: 330px;
         padding: 10px 30px;
     }
     .foto{
-        height: 75px;
+        height: 70px;
     }
     .feed-text{
-        font-size: 17px;
+        font-size: 15px;
     }
     .feed-title{
         font-size: 18px;

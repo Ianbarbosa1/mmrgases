@@ -623,7 +623,7 @@ hr{
     flex-direction: column;
     gap: 10px;
 }
-.porque-escolher h3{
+.porque-escolher h2{
     font-weight:500;
     font-size: 20px;
     z-index: +1;
@@ -668,7 +668,7 @@ hr{
 .contato img{
     height: 60px;
 }
-.contato h4{
+.contato h2{
     font-size: 20px;
     color: rgb(34, 34, 32);
 }
@@ -698,7 +698,7 @@ iframe{
     border-radius: 20px;
     box-shadow: 0px 0px 3px rgb(153, 150, 150);
 }
-.formulario h5{
+.formulario h3{
     font-size: 20px;
     color: rgb(1, 110, 89);
 }
@@ -772,8 +772,9 @@ footer{
 .logo-final p{
     font-size: 14px;
 }
-.contatos-finais h2{
+.titulo-final{
     font-size: 20px;
+    font-weight: 600;
 }
 .contato-numero{
     gap: 5px;
@@ -799,9 +800,6 @@ footer{
 }
 .redes-sociais{
     flex-direction: column;
-}
-.redes-sociais h2{
-    font-size: 20px;
 }
 .sociais{
     gap: 20px;
